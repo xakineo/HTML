@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Цвета в HTML</title>
+    <style>
+      /* Общий стиль для всех цветных блоков (выбирается по классу .box) */
+      .box {
+        padding: 10px; /* внутренний отступ от текста до краёв блока */
+        margin-bottom: 8px; /* внешний отступ снизу между блоками */
+        color: white; /* цвет текста */
+        font-family: Arial, sans-serif; /* шрифт */
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Способы задать цвет в HTML/CSS</h1>
+
+    <!-- 1. Готовое название цвета на английском (всего их около 140) -->
+    <div class="box" style="background-color: tomato">
+      Название цвета: <code>tomato</code>
+    </div>
+
+    <!-- 2. HEX — код цвета в шестнадцатеричном формате #RRGGBB (от 00 до FF) -->
+    <div class="box" style="background-color: #2563eb">
+      HEX: <code>#2563eb</code> (синий)
+    </div>
+
+    <!-- 3. RGB — красный, зелёный, синий (каждое число от 0 до 255) -->
+    <div class="box" style="background-color: rgb(34, 197, 94)">
+      RGB: <code>rgb(34, 197, 94)</code> (зелёный)
+    </div>
+
+    <!-- 4. RGBA — как RGB, но 4-е число задаёт прозрачность (от 0 до 1) -->
+    <div
+      class="box"
+      style="background-color: rgba(239, 68, 68, 0.6); color: black"
+    >
+      RGBA: <code>rgba(239, 68, 68, 0.6)</code> (полупрозрачный красный)
+    </div>
+
+    <!-- color  — цвет текста
+         border — рамка: толщина (2px), тип (solid — сплошная), цвет (orange) -->
+    <p style="color: darkblue; border: 2px solid orange; padding: 8px">
+      Здесь <code>color</code> меняет цвет текста, а
+      <code>border</code> добавляет рамку.
+    </p>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

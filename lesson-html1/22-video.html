@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Видео и YouTube iframe</title>
+  </head>
+  <body>
+    <h1>Видео в HTML</h1>
+
+    <!-- =========================================================== -->
+    <!-- 1. Обычное видео с компьютера: тег <video>                  -->
+    <!-- controls — показывает Play, паузу, громкость и полный экран -->
+    <!-- width    — ширина плеера в пикселях (высота подстроится)    -->
+    <!-- poster   — картинка-заставка до нажатия Play                -->
+    <!-- loop     — повторять видео по кругу                         -->
+    <!-- muted    — без звука (браузеры требуют для autoplay)        -->
+    <!-- autoplay — автозапуск (работает только вместе с muted)      -->
+    <!-- =========================================================== -->
+    <h2>1. Тег &lt;video&gt; (пример кода для локального mp4 файла)</h2>
+    <video width="560" controls>
+      <!-- <source> — путь к видеофайлу (src) и его формат (type) -->
+      <source src="./audios/videoplayback.mp4" type="video/mp4" />
+
+      <!-- Запасной текст, если браузер не поддерживает <video> -->
+      Ваш браузер не поддерживает видео.
+    </video>
+
+    <!-- =========================================================== -->
+    <!-- 2. Видео с YouTube через тег <iframe>                       -->
+    <!-- <iframe>        — встраивает кусок другого сайта (плеер)    -->
+    <!-- width / height  — ширина и высота окна плеера в пикселях    -->
+    <!-- src             — ссылка именно в формате embed/...         -->
+    <!--                   (не watch?v=ID, а embed/ID)               -->
+    <!-- title           — название плеера (важно для доступности)   -->
+    <!-- style           — убирает стандартную рамку вокруг iframe   -->
+    <!-- allow           — список разрешённых функций плеера         -->
+    <!-- referrerpolicy  — настройка приватности при запросе         -->
+    <!-- allowfullscreen — разрешает разворачивать на весь экран     -->
+    <!-- =========================================================== -->
+    <h2>2. Видео с YouTube (тег &lt;iframe&gt;)</h2>
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/LELyXAwPTDI"
+      title="Новый движок Rust: старый ПРОИГРАЛ 3:9… но не везде"
+      style="border: 0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+
+    <!-- Audio — решил просто добавить -->
+    <!-- Примечание: autoplay со звуком браузеры часто блокируют до клика -->
+    <h3>Audio</h3>
+    <audio controls autoplay>
+      <source src="./audios/Xcho - Баллада (feat. МОТ).mp3" type="audio/mpeg" />
+      Ваш браузер не поддерживает аудио.
+    </audio>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

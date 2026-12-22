@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mashhur insonlar — Таблица</title>
+
+    <!-- Исправлено: все стили собраны в <head>, а сама таблица перенесена внутрь <body> -->
+    <style>
+      table {
+        border-collapse: collapse; /* сливаем двойные границы ячеек в одну */
+        width: 60%;
+        background-color: aliceblue;
+      }
+
+      th,
+      td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background-color: azure;
+      }
+
+      img {
+        height: 100px; /* одинаковая высота у всех фото */
+        object-fit: cover; /* сохраняем пропорции без искажений */
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Mashhur insonlar</h2>
+
+    <table>
+      <!-- Исправлено: строка заголовков помещена внутрь <thead> -->
+      <thead>
+        <tr>
+          <th>To'liq ismi</th>
+          <th>Faoliyati</th>
+          <th>Yoshi</th>
+          <th>Rasmi</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Cristiano Ronaldo</td>
+          <td>Futbolchi</td>
+          <td>41</td>
+          <td>
+            <img
+              src="https://avatars.mds.yandex.net/i?id=683093d5f2a6fbc46b47aef964b741ea42ae4ffe-5314878-images-thumbs&n=13"
+              alt="Cristiano Ronaldo"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Donald Trump</td>
+          <td>Prezident</td>
+          <td>80</td>
+          <td>
+            <img
+              src="https://avatars.mds.yandex.net/i?id=311bd8faad63f1fdd168b4d2bd63f0965b37d7a3-10995513-images-thumbs&n=13"
+              alt="Donald Trump"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Pavel Durov</td>
+          <td>Telegram asoschisi</td>
+          <td>42</td>
+          <td>
+            <img
+              src="https://avatars.mds.yandex.net/i?id=b64522baf83d9837aa1bdd338711c7e8765e67c4-4113334-images-thumbs&n=13"
+              alt="Pavel Durov"
+            />
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

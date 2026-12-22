@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Спецсимволы и эмодзи</title>
+  </head>
+  <body>
+    <h1>HTML спецсимволы (Entities) и эмодзи</h1>
+
+    <!-- Некоторые символы (например, <, >, &) нельзя писать просто так,
+         потому что браузер может принять их за начало HTML-тега.
+         Спецкоды всегда начинаются с "&" и заканчиваются точкой с запятой ";" -->
+    <ul>
+      <li><code>&amp;lt;</code> → &lt; (знак «меньше»)</li>
+      <li><code>&amp;gt;</code> → &gt; (знак «больше»)</li>
+      <li>Пример кода на странице: &lt;h1&gt;Привет&lt;/h1&gt;</li>
+      <li><code>&amp;amp;</code> → &amp; (амперсанд)</li>
+      <li><code>&amp;quot;</code> → &quot; (двойные кавычки)</li>
+      <li><code>&amp;copy;</code> → &copy; (авторское право)</li>
+      <li><code>&amp;reg;</code> → &reg; (зарегистрированная марка)</li>
+      <li><code>&amp;euro;</code> → &euro; (евро)</li>
+      <li><code>&amp;hearts;</code> → &hearts; (сердечко)</li>
+      <li>
+        <code>&amp;nbsp;</code> → неразрывный пробел
+        (слова&nbsp;не&nbsp;разорвутся)
+      </li>
+    </ul>
+
+    <!-- Эмодзи при charset="UTF-8" можно писать двумя способами:
+         1. Напрямую (скопировать/вставить)
+         2. Через числовой код формата &#ЧИСЛО; -->
+    <h2>Эмодзи</h2>
+    <p>Напрямую: 😀 😎 🔥 🚀</p>
+    <p>Через код: &#128512; &#128526; &#128293; &#128640;</p>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

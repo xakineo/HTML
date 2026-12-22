@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Блочные и строчные элементы</title>
+    <style>
+      /* Подсветка для блочных элементов */
+      .block-demo {
+        background-color: #dbeafe;
+        border: 1px solid #2563eb;
+        margin-bottom: 6px;
+        padding: 6px;
+      }
+
+      /* Подсветка для строчных элементов */
+      .inline-demo {
+        background-color: #fef08a;
+        border: 1px solid #ca8a04;
+        padding: 2px 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Block (блочные) и Inline (строчные) элементы</h1>
+
+    <!-- Блочные элементы (block):
+         - всегда начинаются с новой строки
+         - занимают всю доступную ширину экрана
+         Примеры: div, p, h1-h6, ul, ol, table, section -->
+    <h2>1. Блочные элементы (div, p)</h2>
+    <div class="block-demo">Я блок div №1 (занимаю всю ширину)</div>
+    <div class="block-demo">Я блок div №2 (начинаюсь с новой строки)</div>
+    <p class="block-demo">Я абзац p — тоже блочный элемент</p>
+
+    <!-- Строчные элементы (inline):
+         - НЕ переносят строку
+         - занимают ровно столько места, сколько в них содержимого
+         Примеры: span, a, strong, em, b, i, img, code -->
+    <h2>2. Строчные элементы (span, a, strong)</h2>
+    <p>
+      Обычный текст, а внутри
+      <span class="inline-demo">первый span</span>,
+      <span class="inline-demo">второй span</span>,
+      <a href="./index.html" class="inline-demo">ссылка a</a> и
+      <strong class="inline-demo">strong</strong> — все идут в одну строку!
+    </p>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

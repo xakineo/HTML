@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Best Practices</title>
+
+    <!-- Минимальный CSS только для аккуратного чтения блоков с кодом -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 720px;
+            margin: 20px auto;
+            padding: 0 15px;
+            line-height: 1.6;
+        }
+
+        pre {
+            background-color: #f3f4f6; /* светло-серый фон под пример кода */
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;          /* горизонтальная прокрутка на узком экране */
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+    <!-- =========================================================== -->
+    <!-- HTML Best Practices — простые правила чистого кода          -->
+    <!-- =========================================================== -->
+    <h1>HTML Best Practices (последняя тема)</h1>
+    <p>Короткая шпаргалка, как писать HTML чисто, понятно и без частых ошибок.</p>
+
+    <!-- 1. Базовая структура документа -->
+    <h2>1. Основной скелет страницы</h2>
+    <ul>
+        <li>Всегда начинай файл с <code>&lt;!DOCTYPE html&gt;</code>.</li>
+        <li>Указывай язык страницы: <code>&lt;html lang="ru"&gt;</code>.</li>
+        <li>Ставь <code>&lt;meta charset="UTF-8"&gt;</code> и <code>viewport</code> внутри <code>&lt;head&gt;</code>.</li>
+        <li>Пиши понятный <code>&lt;title&gt;</code> для каждой страницы.</li>
+    </ul>
+
+    <!-- 2. Оформление и чистота кода -->
+    <h2>2. Аккуратное оформление кода</h2>
+    <ul>
+        <li>Все теги и атрибуты пиши в <strong>нижнем регистре</strong>: <code>&lt;div class="box"&gt;</code>.</li>
+        <li>Значения атрибутов всегда бери в <strong>двойные кавычки</strong>.</li>
+        <li>Всегда закрывай парные теги и соблюдай порядок вложенности.</li>
+        <li>Держи одинаковые отступы (например, 4 пробела) — так код легко читать.</li>
+        <li>Называй файлы латиницей, без пробелов: <code>my-page.html</code>.</li>
+    </ul>
+
+    <!-- 3. Смысл и структура (семантика) -->
+    <h2>3. Семантика и заголовки</h2>
+    <ul>
+        <li>Используй <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>footer</code> вместо одних <code>div</code>.</li>
+        <li>На странице должен быть <strong>один</strong> <code>&lt;main&gt;</code> и обычно <strong>один</strong> <code>&lt;h1&gt;</code>.</li>
+        <li>Не перепрыгивай уровни заголовков (<code>h1</code> → <code>h2</code> → <code>h3</code>). Размер меняй через CSS.</li>
+    </ul>
+
+    <!-- 4. Картинки, ссылки, формы, стили -->
+    <h2>4. Картинки, ссылки, формы и CSS</h2>
+    <ul>
+        <li>У каждого <code>&lt;img&gt;</code> пиши понятный атрибут <code>alt</code>.</li>
+        <li>Для внешних ссылок с <code>target="_blank"</code> добавляй <code>rel="noopener noreferrer"</code>.</li>
+        <li>Пиши понятный текст ссылки: «Урок про формы», а не просто «клик».</li>
+        <li>У полей формы всегда связывай <code>&lt;label for="id"&gt;</code> с <code>id</code> поля.</li>
+        <li>Стили (рамки, цвета, отступы) выноси в CSS, а не пиши старые атрибуты вроде <code>border="1"</code>.</li>
+    </ul>
+
+    <!-- 5. Короткое сравнение: плохо vs хорошо -->
+    <h2>5. Пример: плохо ❌ и хорошо ✅</h2>
+
+    <p><strong>Плохо:</strong></p>
+    <pre><code>&lt;DIV CLASS=box&gt;
+&lt;IMG SRC="photo.jpg"&gt;
+&lt;p&gt;&lt;b&gt;Заголовок&lt;/p&gt;&lt;/b&gt;
+&lt;a href="https://example.com" target=_blank&gt;нажми&lt;/a&gt;
+&lt;/DIV&gt;</code></pre>
+
+    <p><strong>Хорошо:</strong></p>
+    <pre><code>&lt;section class="box"&gt;
+    &lt;h2&gt;Заголовок&lt;/h2&gt;
+    &lt;img src="./images/photo.jpg" alt="Описание фото"&gt;
+    &lt;p&gt;
+        &lt;a href="https://example.com" target="_blank" rel="noopener noreferrer"&gt;
+            Открыть пример сайта
+        &lt;/a&gt;
+    &lt;/p&gt;
+&lt;/section&gt;</code></pre>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+</body>
+</html>

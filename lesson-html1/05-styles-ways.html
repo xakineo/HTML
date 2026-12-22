@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Три способа CSS</title>
+
+    <!-- =========================================================== -->
+    <!-- К HTML-элементам стили можно подключить 3 способами:        -->
+    <!-- 1. Inline CSS   — прямо внутри тега (атрибут style="...")   -->
+    <!-- 2. Internal CSS — внутри тега <style> в разделе <head>      -->
+    <!-- 3. External CSS — в отдельном файле .css (через <link>)     -->
+    <!-- Приоритет: Inline важнее, чем Internal и External           -->
+    <!-- =========================================================== -->
+
+    <!-- 2. Internal CSS (внутренние стили для этой страницы) -->
+    <style>
+      h2 {
+        color: blue; /* цвет текста */
+        font-size: 25px; /* размер шрифта */
+      }
+    </style>
+
+    <!-- 3. External CSS (внешние стили — удобно для нескольких страниц) -->
+    <!-- Исправлено: раньше был путь "style.css", которого не существует -->
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- 1. Inline CSS (строчные стили прямо в атрибуте style) -->
+    <h1 style="color: red; font-size: 35px">Inline CSS</h1>
+
+    <!-- Квадрат с жёлтым фоном, шириной и высотой 100px -->
+    <div style="background-color: yellow; width: 100px; height: 100px">
+      Kvadrat
+    </div>
+
+    <!-- К h2 применяется Internal CSS из тега <style> выше -->
+    <h2>Internal CSS</h2>
+
+    <!-- К h3 применяется External CSS из файла ./css/styles.css -->
+    <h3>External CSS</h3>
+
+    <!-- border-radius: 12px — скругляет углы картинки
+         Исправлено: убран лишний слеш в ".//images", добавлен alt,
+         и border-radius перенесён внутрь атрибута style="..." -->
+    <img
+      src="./images/hqdefault.jpg"
+      alt="Пример картинки"
+      width="200"
+      style="border-radius: 12px"
+    />
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

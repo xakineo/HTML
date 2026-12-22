@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ID and Class Selectors</title>
+    <style>
+      /* 1. Element selector — имя тега выбирает ВСЕ такие элементы */
+      p {
+        color: #333;
+      }
+
+      /* 2. ID selector — знак "#" выбирает ОДИН уникальный элемент.
+              Один и тот же id нельзя повторять на одной странице. */
+      #title {
+        text-align: center;
+        color: blue;
+      }
+
+      #suhrob {
+        background-color: lightgreen;
+      }
+
+      #orifjon {
+        background-color: lightcoral;
+      }
+
+      /* 3. Class selector — точка "." выбирает ВСЕ элементы с таким class.
+              Один класс можно давать сразу нескольким элементам. */
+      .note {
+        background-color: lightyellow;
+        padding: 6px;
+      }
+
+      /* Несколько классов задают через пробел: class="note bold-text" */
+      .bold-text {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 id="title">Bugun HTMLda ID va class atributlarini o'rganamiz</h2>
+
+    <!-- У каждого <p> свой уникальный id -->
+    <p id="orifjon">Сегодня Орифжон не пришёл на урок</p>
+    <p id="suhrob">Сегодня Сухроб не пришёл на урок</p>
+
+    <!-- Один и тот же класс .note можно использовать много раз -->
+    <p class="note">Первый абзац с классом note.</p>
+    <p class="note bold-text">
+      Второй абзац — сразу два класса: note и bold-text!
+    </p>
+
+    <!-- <span> с классом выделяет только часть текста внутри абзаца -->
+    <p>
+      Обычный текст, а <span class="note">это слово выделено через span</span>.
+    </p>
+
+    <p><a href="./cats.html">Переход к списку котов</a></p>
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

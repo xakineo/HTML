@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Картинки и пути к файлам</title>
+    <style>
+      .cover-img {
+        width: 200px; /* ширина рамки */
+        height: 140px; /* высота рамки */
+        object-fit: cover; /* заполняет рамку без растягивания (лишнее ровно обрезается) */
+        border-radius: 10px; /* скругление углов */
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Картинки (&lt;img&gt;) и пути к файлам</h1>
+
+    <!-- Главные атрибуты <img>:
+         src    — путь к файлу или ссылка на картинку
+         alt    — текст-описание (нужен, если картинка не загрузилась, и для скринридеров)
+         width  — ширина в пикселях
+         height — высота в пикселях -->
+
+    <h2>1. Картинка из папки проекта (относительный путь)</h2>
+    <!-- "./"  означает "текущая папка"
+         "../" означает "на одну папку выше" (нужно, например, из папки About Me) -->
+    <img src="./images/bmwlogo.png" alt="Логотип BMW" width="180" />
+
+    <h2>2. Картинка из интернета (абсолютный путь)</h2>
+    <img
+      src="https://avatars.mds.yandex.net/i?id=3366adcaeb04d90dd41bec20f013f20592754e4c-4612093-images-thumbs&n=13"
+      alt="Картинка из интернета"
+      class="cover-img"
+    />
+
+    <h2>3. Картинка с подписью (&lt;figure&gt; и &lt;figcaption&gt;)</h2>
+    <!-- <figure>     — смысловой контейнер для картинки (или графика)
+         <figcaption> — подпись, привязанная к этой картинке -->
+    <figure>
+      <img src="./images/hqdefault.jpg" alt="Превью видео" class="cover-img" />
+      <figcaption>Подпись к картинке через тег figcaption</figcaption>
+    </figure>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

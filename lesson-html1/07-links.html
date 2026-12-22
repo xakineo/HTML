@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Работа со ссылками</title>
+  </head>
+  <body>
+    <h1>Работа со ссылками (тег &lt;a&gt;)</h1>
+    <p>Сейчас мы научимся работать с внешними и внутренними ссылками.</p>
+
+    <!-- Атрибуты тега <a>:
+         href   — адрес, куда перейдёт пользователь
+         target — где открыть ("_blank" открывает в новой вкладке)
+         rel    — "noopener noreferrer" защищает страницу при target="_blank"
+         title  — всплывающая подсказка при наведении мышки -->
+
+    <!-- Внешние ссылки ведут на другие сайты (начинаются с https://) -->
+    <h2>Внешние ссылки</h2>
+    <ul>
+      <li>
+        <a
+          href="https://kun.uz/"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Открыть сайт новостей"
+          >kun.uz</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.instagram.com/xakineo/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Мой Instagram
+        </a>
+      </li>
+      <li>
+        <a
+          href="https://telegram.me/xakineo"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Мой Telegram
+        </a>
+      </li>
+    </ul>
+
+    <!-- Внутренние ссылки ведут на файлы проекта или на якорь (#id) на этой же странице -->
+    <!-- Исправлено: внутри <a>...</a> обязательно должен быть текст или картинка, иначе нечего нажимать -->
+    <h2>Внутренние ссылки</h2>
+    <ul>
+      <li><a href="./01-basics.html">Перейти на урок 01 (Основы)</a></li>
+      <li><a href="#bottom">Перейти вниз этой страницы (якорь #bottom)</a></li>
+    </ul>
+
+    <!-- Специальные ссылки: tel: открывает звонок, mailto: открывает почту -->
+    <h2>Телефон и почта</h2>
+    <p>Телефон: <a href="tel:+998777342636">+998 77 734 26 36</a></p>
+    <p>Почта: <a href="mailto:reide.n034@gmail.com">reide.n034@gmail.com</a></p>
+
+    <!-- Картинка-ссылка: просто кладём <img> внутрь <a>...</a> -->
+    <h2>Картинка как ссылка</h2>
+    <a href="./08-images.html" title="Открыть урок про картинки">
+      <img src="./images/imagexd.png" alt="Перейти к картинкам" width="100" />
+    </a>
+
+    <!-- id="bottom" — точка-цель для якорной ссылки href="#bottom" выше -->
+    <p id="bottom"><strong>Вы дошли до низа страницы!</strong></p>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

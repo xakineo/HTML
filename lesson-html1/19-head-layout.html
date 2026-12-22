@@ -1,0 +1,432 @@
+<!doctype html>
+<!-- <!DOCTYPE html> — говорит браузеру, что это современный HTML5 -->
+<html lang="ru">
+  <!-- <html> — корневой тег всей страницы. lang="ru" — язык документа русский -->
+
+  <!-- ======================================================================= -->
+  <!-- 1. HEAD — служебная часть страницы (пользователь её не видит на сайте)  -->
+  <!-- ======================================================================= -->
+  <head>
+    <!-- Кодировка UTF-8: чтобы русский текст и символы отображались правильно -->
+    <!-- Всегда пишется первой строкой внутри <head> -->
+    <meta charset="UTF-8" />
+
+    <!-- Настройка экрана для телефонов и планшетов (без неё сайт будет мелким) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Название страницы (видно на вкладке браузера и в поиске) -->
+    <title>Простой справочник: head и layout</title>
+
+    <!-- Иконка на вкладке браузера (favicon) — здесь берётся твоя картинка -->
+    <link rel="icon" href="./images/imagexd.png" type="image/png" />
+
+    <!-- Короткое описание страницы для поисковиков (Google, Яндекс) -->
+    <meta
+      name="description"
+      content="Простые и понятные объяснения тегов head и layout в HTML."
+    />
+
+    <!-- Имя автора страницы (необязательно) -->
+    <meta name="author" content="Твоё имя" />
+
+    <!-- Разрешить поисковикам индексировать страницу и переходить по ссылкам -->
+    <!-- Варианты: index / noindex, follow / nofollow -->
+    <meta name="robots" content="index, follow" />
+
+    <!-- Цвет верхней полоски браузера на телефоне (необязательно) -->
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Open Graph — как ссылка будет выглядеть в Telegram, VK, WhatsApp -->
+    <meta property="og:title" content="Справочник по head и layout" />
+    <meta
+      property="og:description"
+      content="Простое объяснение HTML тегов с комментариями."
+    />
+    <meta property="og:type" content="website" />
+    <!-- <meta property="og:image" content="preview.png"> -->
+    <!-- <meta property="og:url" content="https://example.com"> -->
+
+    <!-- Карточка для Twitter / X -->
+    <!-- <meta name="twitter:card" content="summary_large_image"> -->
+    <!-- <meta name="twitter:title" content="Справочник по head и layout"> -->
+
+    <!-- Главная ссылка страницы (защищает от дублей в поиске) -->
+    <!-- <link rel="canonical" href="https://example.com/page"> -->
+
+    <!-- Как подключается файл со стилями CSS -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+    <!-- Как подключается файл со скриптом JS:
+         defer — запускается после загрузки HTML (не тормозит страницу)
+         async — запускается сразу после скачивания (например, счётчик) -->
+    <!-- <script src="script.js" defer></script> -->
+    <!-- <script src="analytics.js" async></script> -->
+
+    <!-- Улучшение: вместо старых HTML-атрибутов border/cellpadding используем CSS -->
+    <style>
+      table {
+        border-collapse: collapse; /* убираем двойные рамки */
+      }
+
+      th,
+      td {
+        border: 1px solid #999; /* тонкая серая рамка */
+        padding: 6px; /* отступ внутри ячеек */
+        text-align: left; /* текст по левому краю */
+      }
+    </style>
+  </head>
+
+  <!-- ======================================================================= -->
+  <!-- 2. BODY — видимая часть страницы (здесь строится Layout — каркас)       -->
+  <!-- ======================================================================= -->
+  <body>
+    <!-- <header> — шапка сайта (логотип, название, меню) -->
+    <header>
+      <h1>HTML: head и layout — простое объяснение</h1>
+      <p>
+        Почти чистый HTML с минимальным CSS для рамки таблицы. Весь код легко
+        читать.
+      </p>
+
+      <!-- <nav> — главное меню (навигация по разделам страницы) -->
+      <nav>
+        <ul>
+          <li><a href="#skeleton">Скелет документа</a></li>
+          <li><a href="#head-info">Теги внутри head</a></li>
+          <li><a href="#layout-info">Теги для layout (каркас)</a></li>
+          <li><a href="#layout-example">Готовый пример layout</a></li>
+          <li><a href="#other-tags">Другие полезные теги</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <hr />
+
+    <!-- <main> — основной уникальный контент страницы (один на всю страницу) -->
+    <main>
+      <!-- <section> — отдельный смысловой раздел с заголовком -->
+      <section id="skeleton">
+        <h2>1. Простой скелет HTML-страницы</h2>
+        <p>
+          Любая страница состоит из двух частей:
+          <strong>head</strong> (настройки) и <strong>body</strong> (то, что
+          видно на экране).
+        </p>
+
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Название страницы&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;Шапка сайта&lt;/header&gt;
+    &lt;main&gt;Основной текст&lt;/main&gt;
+    &lt;footer&gt;Подвал сайта&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </section>
+
+      <hr />
+
+      <section id="head-info">
+        <h2>2. Что писать внутри &lt;head&gt;</h2>
+        <p>
+          Теги в <code>&lt;head&gt;</code> не рисуются на странице. Они нужны
+          браузеру, поисковикам и мессенджерам.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Тег</th>
+              <th>Зачем нужен</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+              <td>
+                Кодировка текста. Без неё русский текст может отображаться
+                кракозябрами.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code
+                  >&lt;meta name="viewport" content="width=device-width,
+                  initial-scale=1.0"&gt;</code
+                >
+              </td>
+              <td>Делает нормальный масштаб на телефонах и планшетах.</td>
+            </tr>
+            <tr>
+              <td><code>&lt;title&gt;...&lt;/title&gt;</code></td>
+              <td>
+                Название на вкладке браузера и главный заголовок в поиске.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>&lt;meta name="description" content="..."&gt;</code>
+              </td>
+              <td>
+                Краткое описание сайта под заголовком в поиске (обычно 120–160
+                символов).
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>&lt;meta name="robots" content="index, follow"&gt;</code>
+              </td>
+              <td>
+                Говорит поисковику, нужно ли добавлять страницу в поиск и ходить
+                по ссылкам.
+              </td>
+            </tr>
+            <tr>
+              <td><code>&lt;meta name="author" content="..."&gt;</code></td>
+              <td>Указывает автора страницы.</td>
+            </tr>
+            <tr>
+              <td>
+                <code>&lt;meta property="og:title" content="..."&gt;</code>
+              </td>
+              <td>
+                Заголовок для превью, когда кидаешь ссылку в Telegram, VK,
+                Discord.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code
+                  >&lt;meta property="og:description" content="..."&gt;</code
+                >
+              </td>
+              <td>Описание для превью ссылки в соцсетях.</td>
+            </tr>
+            <tr>
+              <td>
+                <code>&lt;meta property="og:image" content="..."&gt;</code>
+              </td>
+              <td>Картинка для превью ссылки в соцсетях (обычно 1200×630).</td>
+            </tr>
+            <tr>
+              <td><code>&lt;link rel="canonical" href="..."&gt;</code></td>
+              <td>
+                Показывает поисковику главный адрес страницы (защита от дублей).
+              </td>
+            </tr>
+            <tr>
+              <td><code>&lt;link rel="icon" href="..."&gt;</code></td>
+              <td>Маленькая иконка на вкладке браузера (favicon).</td>
+            </tr>
+            <tr>
+              <td>
+                <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>
+              </td>
+              <td>Подключает внешний файл со стилями (CSS).</td>
+            </tr>
+            <tr>
+              <td>
+                <code>&lt;script src="script.js" defer&gt;&lt;/script&gt;</code>
+              </td>
+              <td>
+                Подключает JavaScript. <code>defer</code> не тормозит загрузку
+                страницы.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <code>&lt;script src="count.js" async&gt;&lt;/script&gt;</code>
+              </td>
+              <td>
+                Подключает независимый скрипт (например, счётчик). Запускается
+                сразу после загрузки.
+              </td>
+            </tr>
+            <tr>
+              <td><code>&lt;noscript&gt;...&lt;/noscript&gt;</code></td>
+              <td>
+                Запасной текст или стиль, если у пользователя отключён
+                JavaScript.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section id="layout-info">
+        <h2>3. Теги для Layout (структура / каркас страницы)</h2>
+        <p>
+          <strong>Layout</strong> — это то, как расположены блоки на странице:
+          шапка, меню, основной контент, боковая панель, подвал.
+        </p>
+
+        <!-- <article> — самостоятельный кусок контента (статья, пост, карточка товара) -->
+        <article>
+          <h3>Основные теги каркаса:</h3>
+          <ul>
+            <li>
+              <strong>&lt;header&gt;</strong> — шапка сайта или отдельной статьи
+              (логотип, заголовок, меню).
+            </li>
+            <li>
+              <strong>&lt;nav&gt;</strong> — блок с главными ссылками навигации
+              (меню).
+            </li>
+            <li>
+              <strong>&lt;main&gt;</strong> — главное содержимое страницы (на
+              странице должен быть только один).
+            </li>
+            <li>
+              <strong>&lt;section&gt;</strong> — раздел по одной теме (например:
+              «О нас», «Контакты», «Услуги»).
+            </li>
+            <li>
+              <strong>&lt;article&gt;</strong> — отдельная законченная запись
+              (пост, новость, карточка, комментарий).
+            </li>
+            <li>
+              <strong>&lt;aside&gt;</strong> — боковая панель или дополнительная
+              информация (фильтры, ссылки, заметки).
+            </li>
+            <li>
+              <strong>&lt;footer&gt;</strong> — подвал сайта (копирайт,
+              контакты, политика, соцсети).
+            </li>
+            <li>
+              <strong>&lt;div&gt;</strong> — обычный пустой контейнер без
+              смысла. Используется, когда смысловые теги не подходят.
+            </li>
+            <li>
+              <strong>&lt;span&gt;</strong> — маленький строчный контейнер
+              внутри текста (чтобы выделить слово).
+            </li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Как запомнить разницу между section, article и div:</h3>
+          <ul>
+            <li>
+              <strong>section</strong> — часть страницы с общим заголовком
+              («Наши услуги»).
+            </li>
+            <li>
+              <strong>article</strong> — готовый элемент, который можно вырезать
+              и перенести отдельно (одна новость или один товар).
+            </li>
+            <li>
+              <strong>div</strong> — просто коробка, когда нужно сгруппировать
+              блоки для вёрстки.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <hr />
+
+      <section id="layout-example">
+        <h2>4. Готовый пример простого Layout</h2>
+        <p>Вот как обычно собирается страница целиком:</p>
+
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Мой сайт&lt;/title&gt;
+    &lt;meta name="description" content="Учебный сайт с правильной структурой."&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Логотип сайта&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;a href="#home"&gt;Главная&lt;/a&gt;
+            &lt;a href="#about"&gt;О нас&lt;/a&gt;
+            &lt;a href="#contact"&gt;Контакты&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+        &lt;section&gt;
+            &lt;h2&gt;Последние статьи&lt;/h2&gt;
+            &lt;article&gt;
+                &lt;h3&gt;Статья 1&lt;/h3&gt;
+                &lt;p&gt;Текст первой статьи.&lt;/p&gt;
+            &lt;/article&gt;
+        &lt;/section&gt;
+
+        &lt;aside&gt;
+            &lt;h3&gt;Полезные ссылки&lt;/h3&gt;
+            &lt;p&gt;Дополнительная информация сбоку.&lt;/p&gt;
+        &lt;/aside&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2026 Мой сайт&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </section>
+
+      <hr />
+
+      <section id="other-tags">
+        <h2>5. Короткая шпаргалка по частым ошибкам</h2>
+        <ol>
+          <li>
+            Не забывай <code>&lt;!DOCTYPE html&gt;</code> в самой первой строке.
+          </li>
+          <li>
+            Ставь <code>&lt;meta charset="UTF-8"&gt;</code> первым внутри
+            <code>&lt;head&gt;</code>.
+          </li>
+          <li>
+            Не забывай <code>&lt;meta name="viewport" ...&gt;</code>, иначе на
+            телефоне всё будет мелким.
+          </li>
+          <li>Используй только один <code>&lt;main&gt;</code> на страницу.</li>
+          <li>
+            Не заменяй весь сайт на одни <code>&lt;div&gt;</code> — используй
+            <code>header</code>, <code>nav</code>, <code>main</code>,
+            <code>section</code>, <code>article</code>, <code>aside</code>,
+            <code>footer</code>.
+          </li>
+          <li>
+            Не используй устаревшие атрибуты <code>border="1"</code> и
+            <code>cellpadding</code> в таблице — пиши рамки и отступы в CSS.
+          </li>
+          <li>
+            Если подключаешь JS в <code>&lt;head&gt;</code>, добавляй атрибут
+            <code>defer</code>.
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <!-- <aside> — дополнительная заметка вне основного раздела -->
+    <aside>
+      <p>
+        <strong>Совет:</strong> открой этот файл в редакторе кода — прямо в нём
+        внутри <code>&lt;head&gt;</code> и <code>&lt;body&gt;</code> написаны
+        комментарии к каждому тегу.
+      </p>
+    </aside>
+
+    <hr />
+
+    <!-- <footer> — подвал страницы -->
+    <footer>
+      <p>Простой учебный файл 19-head-layout.html.</p>
+      <p>
+        <a href="#">Наверх</a> | <a href="./index.html">← Назад к оглавлению</a>
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Списки — Lists</title>
+  </head>
+  <body>
+    <!-- =========================================================== -->
+    <!-- HTMLda ro'yxatlar 3 turga bo'linadi:                        -->
+    <!-- 1. <ul> — Unordered List (маркированный / tartibsiz)        -->
+    <!-- 2. <ol> — Ordered List (нумерованный / tartibli)            -->
+    <!-- 3. <dl> — Description List (список описаний / izohli)       -->
+    <!-- <li>    — один пункт списка внутри <ul> или <ol>            -->
+    <!-- =========================================================== -->
+
+    <h2>Ro'yxatlar</h2>
+
+    <h3>Studentlar ro'yxati (ul + list-style-type)</h3>
+    <!-- list-style-type меняет значок маркера:
+         disc   — закрашенный кружок (по умолчанию)
+         circle — пустой кружок
+         square — квадратик
+         none   — без маркера -->
+    <ul style="list-style-type: disc">
+      <li>Ali</li>
+      <li>Vali</li>
+      <li>Hasan</li>
+      <li>Husan</li>
+    </ul>
+
+    <h3>Mevalar ro'yxati (ul)</h3>
+    <ul>
+      <li>Olma</li>
+      <li>Banan</li>
+      <li>Anor</li>
+      <li>Uzum</li>
+    </ul>
+
+    <h3>Tartiblangan bozorlik ro'yxati (ol)</h3>
+    <!-- Полезные атрибуты <ol>:
+         start="5" — начать нумерацию с числа 5
+         reversed  — обратный порядок (например, 4, 3, 2, 1) -->
+    <ol>
+      <li>Go'sht</li>
+      <li>Kartoshka</li>
+      <li>Yog'</li>
+      <li>Tuxum</li>
+    </ol>
+
+    <h3>Top smartfonlar ro'yxati (ol type="I")</h3>
+    <!-- Атрибут type меняет вид нумерации:
+         "1"     — обычные числа (1, 2, 3...)
+         "A"/"a" — латинские буквы (A, B, C... / a, b, c...)
+         "I"/"i" — римские цифры (I, II, III... / i, ii, iii...) -->
+    <ol type="I">
+      <li>iPhone 18 Pro Max</li>
+      <li>Samsung Galaxy S26 Ultra</li>
+      <li>Google Pixel 11 Pro</li>
+      <li>Xiaomi Mi 17 Pro Max</li>
+    </ol>
+
+    <!-- Вложенный список: новый <ul> или <ol> ставится ВНУТРЬ <li> -->
+    <h3>Вложенный список (Nested list)</h3>
+    <ul>
+      <li>
+        Frontend
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </li>
+      <li>
+        Backend
+        <ol>
+          <li>Python</li>
+          <li>Node.js</li>
+        </ol>
+      </li>
+    </ul>
+
+    <!-- Список описаний:
+         <dl> — весь список
+         <dt> — термин (название)
+         <dd> — описание термина (автоматически с отступом) -->
+    <h3>Список описаний (dl, dt, dd)</h3>
+    <dl>
+      <dt>HTML</dt>
+      <dd>Язык разметки для создания структуры сайта.</dd>
+      <dt>CSS</dt>
+      <dd>Язык стилей для оформления страницы.</dd>
+    </dl>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

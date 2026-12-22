@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Таблица</title>
+
+    <!-- Исправлено: весь <style> находится один раз внутри <head>, а не внутри <tr> -->
+    <style>
+      table {
+        border-collapse: collapse; /* убирает двойные рамки между ячейками */
+        width: 50%; /* ширина таблицы — половина экрана */
+        background-color: aliceblue;
+      }
+
+      th,
+      td {
+        border: 1px solid black; /* рамка вокруг каждой ячейки */
+        padding: 10px; /* внутренний отступ внутри ячейки */
+        text-align: left; /* выравнивание текста по левому краю */
+      }
+
+      th {
+        background-color: azure; /* отдельный светлый фон для шапки */
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Работа с таблицей</h2>
+
+    <!-- Теги таблицы:
+         <table> — вся таблица
+         <thead> — шапка таблицы (строка с заголовками <th>)
+         <tbody> — основная часть (строки с данными <td>)
+         <tr>    — строка (table row)
+         <th>    — ячейка-заголовок (жирный текст по центру по умолчанию)
+         <td>    — обычная ячейка данных (table data) -->
+    <table>
+      <!-- Исправлено: <thead> теперь оборачивает строку с <th>, а не стоит пустым -->
+      <thead>
+        <tr>
+          <th>Person</th>
+          <th>Age</th>
+          <th>Address</th>
+          <th>Photo</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- Исправлено: добавлена 4-я ячейка Photo, чтобы число столбцов совпадало с шапкой -->
+        <tr>
+          <td>Jumaniyoz</td>
+          <td>16</td>
+          <td>Shovot</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Robiya</td>
+          <td>16</td>
+          <td>Shovot</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Charos</td>
+          <td>16</td>
+          <td>Shovot</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Orifjon</td>
+          <td>67</td>
+          <td>Afrika</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>

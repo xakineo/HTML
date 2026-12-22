@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Формы в HTML</title>
+    <style>
+      form {
+        max-width: 360px; /* ограничиваем ширину формы */
+      }
+
+      .field {
+        margin-bottom: 10px; /* отступ между полями */
+      }
+
+      label {
+        font-weight: bold; /* делаем подписи полей жирными */
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Простая форма в HTML (&lt;form&gt;)</h1>
+
+    <!-- <form> — контейнер для полей ввода
+         action — адрес, куда отправляются данные (здесь "#" — никуда)
+         Частые атрибуты полей:
+         id          — связывает поле с <label for="...">
+         name        — имя поля, под которым значение уйдёт на сервер
+         placeholder — серая подсказка внутри пустого поля
+         required    — запрещает отправку, если поле не заполнено -->
+    <form action="#">
+      <div class="field">
+        <!-- <label for="name"> подписывает поле и при клике ставит курсор в id="name" -->
+        <label for="name">Имя:</label><br />
+        <!-- type="text" — обычная строка текста -->
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Введи имя"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="email">Email:</label><br />
+        <!-- type="email" — проверяет, что введён адрес почты с символом @ -->
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@mail.com"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="pass">Пароль:</label><br />
+        <!-- type="password" — скрывает вводимые символы точками -->
+        <input
+          type="password"
+          id="pass"
+          name="pass"
+          placeholder="Минимум 6 символов"
+        />
+      </div>
+
+      <div class="field">
+        <label for="age">Возраст:</label><br />
+        <!-- type="number" — разрешает только числа
+                 min / max     — минимальное и максимальное допустимое значение -->
+        <input type="number" id="age" name="age" min="1" max="120" />
+      </div>
+
+      <div class="field">
+        <label for="city">Город:</label><br />
+        <!-- <select> — выпадающий список
+                 <option> — один вариант; value — значение, которое отправится -->
+        <select id="city" name="city">
+          <option value="shovot">Шовот</option>
+          <option value="urgench">Ургенч</option>
+          <option value="tashkent">Ташкент</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <!-- type="radio" — переключатель: выбрать можно только ОДИН вариант
+                 Чтобы кнопки объединились в группу, у них должен быть одинаковый name -->
+        <p>Пол:</p>
+        <input type="radio" id="male" name="gender" value="male" />
+        <label for="male">Мужской</label>
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female">Женский</label>
+      </div>
+
+      <div class="field">
+        <!-- type="checkbox" — галочка (да / нет) -->
+        <input type="checkbox" id="agree" name="agree" required />
+        <label for="agree">Согласен с правилами</label>
+      </div>
+
+      <div class="field">
+        <label for="about">О себе:</label><br />
+        <!-- <textarea> — многострочное текстовое поле
+                 rows / cols — стартовая высота (в строках) и ширина (в символах) -->
+        <textarea
+          id="about"
+          name="about"
+          rows="3"
+          cols="30"
+          placeholder="Напиши пару слов"
+        ></textarea>
+      </div>
+
+      <!-- type="submit" — отправляет форму
+             type="reset"  — очищает все поля до начального состояния -->
+      <button type="submit">Отправить</button>
+      <button type="reset">Очистить</button>
+    </form>
+
+    <p><a href="./index.html">← Назад к оглавлению</a></p>
+  </body>
+</html>
